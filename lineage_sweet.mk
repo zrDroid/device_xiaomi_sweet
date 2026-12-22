@@ -14,6 +14,9 @@ $(call inherit-product, device/xiaomi/sweet/device.mk)
 
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+
+# Bundle the zrDroid ARM64 GApps selected by the explicit sweet manifest.
+$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
 TARGET_SCREEN_WIDTH := 1080
 TARGET_SUPPORTS_QUICK_TAP := false
 
